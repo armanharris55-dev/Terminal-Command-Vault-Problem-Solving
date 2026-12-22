@@ -6,7 +6,7 @@ Useful terminal commands and problem-solving tricks for Windows, by **ITZZ ARMAN
 
 | # | Topic | Video |
 |---|-------|-------|
-| 01 | List, uninstall and force close apps | Link coming soon |
+| 01 | List, uninstall and force close apps | https://youtu.be/nefmavUfsdw?si=aynFA91xilleEA_j |
 
 ## Apps
 
