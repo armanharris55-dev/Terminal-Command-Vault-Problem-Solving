@@ -49,7 +49,5 @@ Useful terminal commands and problem-solving tricks for Windows, by **ITZZ ARMAN
 |---|-------|-------|
 | 02 |   comming Soon     |   comming Soon |
 
-- Portfolio: https://itzzarman.possify360.com
 - YouTube playlist: Terminal Command Vault
 
-If this helped you, star the repository and subscribe for more videos.
